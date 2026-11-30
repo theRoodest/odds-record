@@ -1,63 +1,63 @@
 {
- "built_at": "2026-11-29T06:09-05:00",
+ "built_at": "2026-11-30T06:08-05:00",
  "overall": {
   "key": "all",
-  "flagged": 424,
-  "settled": 383,
-  "wins": 121,
+  "flagged": 426,
+  "settled": 384,
+  "wins": 122,
   "losses": 262,
   "pushes": 0,
-  "hit_rate": 0.31592689295039167,
-  "roi_flat": -0.2396735229457375,
+  "hit_rate": 0.3177083333333333,
+  "roi_flat": -0.2365453667361432,
   "roi_flat_ci": [
-   -0.4210346919574835,
-   -0.05831235393399148
+   -0.4175375025525078,
+   -0.055553230919778596
   ],
-  "roi_staked": -0.14056819200114198,
-  "n_close": 416,
-  "clv_mean": 0.005470560083044653,
+  "roi_staked": -0.1322332104838441,
+  "n_close": 417,
+  "clv_mean": 0.005483085120815338,
   "clv_ci": [
-   0.0019358383321789,
-   0.009005281833910406
+   0.001956682600500492,
+   0.009009487641130184
   ],
-  "beat_close": 250,
+  "beat_close": 251,
   "n_close_model": 75,
   "n_news": 17,
-  "clv_ex_news_mean": 0.0041890048252782325,
-  "n_close_ex_news": 399,
-  "beat_close_ex_news": 236,
+  "clv_ex_news_mean": 0.00420526606529859,
+  "n_close_ex_news": 400,
+  "beat_close_ex_news": 237,
   "first": "2026-10-03",
-  "last": "2026-11-29",
+  "last": "2026-11-30",
   "status": ""
  },
  "no_golf": {
   "key": "all but golf",
-  "flagged": 248,
-  "settled": 245,
-  "wins": 116,
+  "flagged": 250,
+  "settled": 246,
+  "wins": 117,
   "losses": 129,
   "pushes": 0,
-  "hit_rate": 0.47346938775510206,
-  "roi_flat": -0.0682243236253771,
+  "hit_rate": 0.47560975609756095,
+  "roi_flat": -0.06403829604341028,
   "roi_flat_ci": [
-   -0.20144449887869353,
-   0.06499585162793935
+   -0.19696926020449135,
+   0.0688926681176708
   ],
-  "roi_staked": -0.10534024105216086,
-  "n_close": 240,
-  "clv_mean": 0.001098574267137433,
+  "roi_staked": -0.09628954154229609,
+  "n_close": 241,
+  "clv_mean": 0.0011383872404415133,
   "clv_ci": [
-   -0.004797992550866256,
-   0.0069951410851411214
+   -0.0047343277675632334,
+   0.00701110224844626
   ],
-  "beat_close": 110,
+  "beat_close": 111,
   "n_close_model": 75,
   "n_news": 16,
-  "clv_ex_news_mean": -0.0012456052610754897,
-  "n_close_ex_news": 224,
-  "beat_close_ex_news": 97,
+  "clv_ex_news_mean": -0.0011925425673221732,
+  "n_close_ex_news": 225,
+  "beat_close_ex_news": 98,
   "first": "2026-10-03",
-  "last": "2026-11-29",
+  "last": "2026-11-30",
   "status": ""
  },
  "by_sport": {
@@ -136,15 +136,15 @@
    ],
    "roi_staked": -0.4196229427703688,
    "n_close": 25,
-   "clv_mean": -0.0008740350455283119,
+   "clv_mean": -0.0009168604183844109,
    "clv_ci": [
-    -0.008296485669752298,
-    0.006548415578695674
+    -0.00833938500723053,
+    0.006505664170461708
    ],
    "beat_close": 11,
    "n_close_model": 9,
    "n_news": 0,
-   "clv_ex_news_mean": -0.0008740350455283119,
+   "clv_ex_news_mean": -0.0009168604183844109,
    "n_close_ex_news": 25,
    "beat_close_ex_news": 11,
    "first": "2026-10-04",
@@ -453,32 +453,32 @@
   },
   "ncaab": {
    "key": "ncaab",
-   "flagged": 56,
-   "settled": 55,
-   "wins": 22,
+   "flagged": 58,
+   "settled": 56,
+   "wins": 23,
    "losses": 33,
    "pushes": 0,
-   "hit_rate": 0.4,
-   "roi_flat": -0.16510701721401416,
+   "hit_rate": 0.4107142857142857,
+   "roi_flat": -0.1449883479505771,
    "roi_flat_ci": [
-    -0.4553443519861085,
-    0.12513031755808018
+    -0.43271069697420306,
+    0.14273400107304882
    ],
-   "roi_staked": -0.12217069581761188,
-   "n_close": 55,
-   "clv_mean": 0.0012598034473391665,
+   "roi_staked": -0.09315036056977777,
+   "n_close": 56,
+   "clv_mean": 0.0014473807992585244,
    "clv_ci": [
-    -0.01757408528765544,
-    0.020093692182333773
+    -0.017050784696262065,
+    0.019945546294779116
    ],
-   "beat_close": 33,
+   "beat_close": 34,
    "n_close_model": 15,
    "n_news": 11,
-   "clv_ex_news_mean": -0.0042260525780357305,
-   "n_close_ex_news": 44,
-   "beat_close_ex_news": 25,
+   "clv_ex_news_mean": -0.0038707150728610872,
+   "n_close_ex_news": 45,
+   "beat_close_ex_news": 26,
    "first": "2026-11-01",
-   "last": "2026-11-29",
+   "last": "2026-11-30",
    "status": ""
   },
   "spl": {
@@ -672,15 +672,15 @@
    ],
    "roi_staked": -0.38789984432429936,
    "n_close": 19,
-   "clv_mean": 0.0012137812821509473,
+   "clv_mean": 0.0011574321073402909,
    "clv_ci": [
-    -0.0073586873262477485,
-    0.009786249890549643
+    -0.007418067795023131,
+    0.009732932009703713
    ],
    "beat_close": 9,
    "n_close_model": 9,
    "n_news": 0,
-   "clv_ex_news_mean": 0.0012137812821509473,
+   "clv_ex_news_mean": 0.0011574321073402909,
    "n_close_ex_news": 19,
    "beat_close_ex_news": 9,
    "first": "2026-10-04",
@@ -1166,37 +1166,37 @@
   },
   "ncaab/spread": {
    "key": "ncaab/spread",
-   "flagged": 20,
-   "settled": 19,
-   "wins": 7,
+   "flagged": 21,
+   "settled": 20,
+   "wins": 8,
    "losses": 12,
    "pushes": 0,
-   "hit_rate": 0.3684210526315789,
-   "roi_flat": -0.26215724076405184,
+   "hit_rate": 0.4,
+   "roi_flat": -0.20097245564892616,
    "roi_flat_ci": [
-    -0.7092010727366249,
-    0.1848865912085212
+    -0.6417044580137875,
+    0.23975954671593516
    ],
-   "roi_staked": -0.20267331495461685,
-   "n_close": 19,
-   "clv_mean": 0.003912919253456055,
+   "roi_staked": -0.14242337147650203,
+   "n_close": 20,
+   "clv_mean": 0.004305480048524412,
    "clv_ci": [
-    -0.02436081152475166,
-    0.032186650031663766
+    -0.022528369335191013,
+    0.031139329432239835
    ],
-   "beat_close": 10,
+   "beat_close": 11,
    "n_close_model": 14,
    "n_news": 2,
-   "clv_ex_news_mean": -0.0011251122791374028,
-   "n_close_ex_news": 17,
-   "beat_close_ex_news": 8,
+   "clv_ex_news_mean": -0.00040904297725070156,
+   "n_close_ex_news": 18,
+   "beat_close_ex_news": 9,
    "first": "2026-11-01",
-   "last": "2026-11-29",
+   "last": "2026-11-30",
    "status": "unproven"
   },
   "ncaab/ml": {
    "key": "ncaab/ml",
-   "flagged": 35,
+   "flagged": 36,
    "settled": 35,
    "wins": 14,
    "losses": 21,
@@ -1221,7 +1221,7 @@
    "n_close_ex_news": 26,
    "beat_close_ex_news": 17,
    "first": "2026-11-02",
-   "last": "2026-11-28",
+   "last": "2026-11-30",
    "status": "proven"
   },
   "nba/ml": {
@@ -1669,9 +1669,15 @@
    "files": 17,
    "source_commit": "55ba997745bd49ef16b44c6b864f1023f6806d18",
    "public_commit": "640164bd83df1109a17452ff6babed65769b5497"
+  },
+  {
+   "date": "2026-11-29",
+   "files": 17,
+   "source_commit": "6eb74dc91debaa2608e513fdeeb1acf6929238a0",
+   "public_commit": "5692154f47c171e2e2ac6624e2fe35ecb26f77a7"
   }
  ],
- "unbroken_days": 40,
+ "unbroken_days": 41,
  "changelog": [
   [
    "2026-10-03",
@@ -4388,7 +4394,7 @@
    "stake": 0.004139692354931568,
    "outcome": 1.0,
    "profit": 0.925925925925926,
-   "clv": -0.012959017734422984,
+   "clv": -0.013164224258707113,
    "clv_basis": "model",
    "news": false
   },
@@ -5108,7 +5114,7 @@
    "stake": 0.001627166466202051,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.0008506060721242825,
+   "clv": -0.0008502409475055206,
    "clv_basis": "model",
    "news": false
   },
@@ -5156,7 +5162,7 @@
    "stake": 0.0015611607059985901,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.019740097302487825,
+   "clv": 0.019667870539503585,
    "clv_basis": "model",
    "news": false
   },
@@ -5620,7 +5626,7 @@
    "stake": 0.0060651541728040295,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.024491618473986954,
+   "clv": 0.02449198233869554,
    "clv_basis": "model",
    "news": false
   },
@@ -5988,7 +5994,7 @@
    "stake": 0.006399544612618672,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.01877125492012155,
+   "clv": 0.01868265154624682,
    "clv_basis": "model",
    "news": false
   },
@@ -6196,7 +6202,7 @@
    "stake": 0.005424362336029495,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.0005472731583833212,
+   "clv": -0.0007928621122004209,
    "clv_basis": "model",
    "news": false
   },
@@ -6212,7 +6218,7 @@
    "stake": 0.004472669980385348,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.0010083916524254999,
+   "clv": 0.0008742874331153505,
    "clv_basis": "model",
    "news": false
   },
@@ -7204,7 +7210,7 @@
    "stake": 0.009140331622329287,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.01772770753361308,
+   "clv": -0.017964846751181818,
    "clv_basis": "model",
    "news": false
   },
@@ -7604,7 +7610,7 @@
    "stake": 0.007583472167712827,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.032051270300151036,
+   "clv": 0.0319627760412603,
    "clv_basis": "model",
    "news": false
   },
@@ -7846,6 +7852,22 @@
    "profit": 2.7,
    "clv": 0.01235694682469396,
    "clv_basis": "books",
+   "news": false
+  },
+  {
+   "report_date": "2026-11-29",
+   "sport": "ncaab",
+   "market": "spread",
+   "side": "home",
+   "label": "Stanford -16.5",
+   "book": "Novig",
+   "price": -104,
+   "line": -16.5,
+   "stake": 0.012185643980701488,
+   "outcome": 1.0,
+   "profit": 0.9615384615384617,
+   "clv": 0.011764135154823219,
+   "clv_basis": "rung",
    "news": false
   }
  ]
