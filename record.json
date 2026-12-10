@@ -1,8 +1,8 @@
 {
- "built_at": "2026-12-09T06:09-05:00",
+ "built_at": "2026-12-10T06:11-05:00",
  "overall": {
   "key": "all",
-  "flagged": 486,
+  "flagged": 491,
   "settled": 446,
   "wins": 148,
   "losses": 298,
@@ -27,12 +27,12 @@
   "n_close_ex_news": 440,
   "beat_close_ex_news": 260,
   "first": "2026-10-03",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "status": ""
  },
  "no_golf": {
   "key": "all but golf",
-  "flagged": 310,
+  "flagged": 315,
   "settled": 308,
   "wins": 143,
   "losses": 165,
@@ -57,7 +57,7 @@
   "n_close_ex_news": 265,
   "beat_close_ex_news": 121,
   "first": "2026-10-03",
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "status": ""
  },
  "by_sport": {
@@ -273,7 +273,7 @@
   },
   "nba": {
    "key": "nba",
-   "flagged": 33,
+   "flagged": 36,
    "settled": 32,
    "wins": 13,
    "losses": 19,
@@ -298,7 +298,7 @@
    "n_close_ex_news": 23,
    "beat_close_ex_news": 12,
    "first": "2026-10-23",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "status": ""
   },
   "efl": {
@@ -453,7 +453,7 @@
   },
   "ncaab": {
    "key": "ncaab",
-   "flagged": 87,
+   "flagged": 88,
    "settled": 87,
    "wins": 38,
    "losses": 49,
@@ -478,7 +478,7 @@
    "n_close_ex_news": 66,
    "beat_close_ex_news": 38,
    "first": "2026-11-01",
-   "last": "2026-12-08",
+   "last": "2026-12-10",
    "status": ""
   },
   "spl": {
@@ -509,6 +509,30 @@
    "beat_close_ex_news": 0,
    "first": "2026-11-29",
    "last": "2026-11-29",
+   "status": ""
+  },
+  "uecl": {
+   "key": "uecl",
+   "flagged": 1,
+   "settled": 0,
+   "wins": 0,
+   "losses": 0,
+   "pushes": 0,
+   "hit_rate": null,
+   "roi_flat": null,
+   "roi_flat_ci": null,
+   "roi_staked": null,
+   "n_close": 0,
+   "clv_mean": null,
+   "clv_ci": null,
+   "beat_close": 0,
+   "n_close_model": 0,
+   "n_news": 0,
+   "clv_ex_news_mean": null,
+   "n_close_ex_news": 0,
+   "beat_close_ex_news": 0,
+   "first": "2026-12-10",
+   "last": "2026-12-10",
    "status": ""
   }
  },
@@ -1202,7 +1226,7 @@
   },
   "ncaab/ml": {
    "key": "ncaab/ml",
-   "flagged": 54,
+   "flagged": 55,
    "settled": 54,
    "wins": 22,
    "losses": 32,
@@ -1227,7 +1251,7 @@
    "n_close_ex_news": 37,
    "beat_close_ex_news": 24,
    "first": "2026-11-02",
-   "last": "2026-12-04",
+   "last": "2026-12-10",
    "status": "proven"
   },
   "nba/ml": {
@@ -1322,7 +1346,7 @@
   },
   "nba/total": {
    "key": "nba/total",
-   "flagged": 29,
+   "flagged": 32,
    "settled": 28,
    "wins": 11,
    "losses": 17,
@@ -1347,7 +1371,7 @@
    "n_close_ex_news": 19,
    "beat_close_ex_news": 11,
    "first": "2026-11-20",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "status": "proven"
   },
   "nfl/total": {
@@ -1438,6 +1462,30 @@
    "beat_close_ex_news": 0,
    "first": "2026-11-29",
    "last": "2026-11-29",
+   "status": "unproven"
+  },
+  "uecl/ml": {
+   "key": "uecl/ml",
+   "flagged": 1,
+   "settled": 0,
+   "wins": 0,
+   "losses": 0,
+   "pushes": 0,
+   "hit_rate": null,
+   "roi_flat": null,
+   "roi_flat_ci": null,
+   "roi_staked": null,
+   "n_close": 0,
+   "clv_mean": null,
+   "clv_ci": null,
+   "beat_close": 0,
+   "n_close_model": 0,
+   "n_news": 0,
+   "clv_ex_news_mean": null,
+   "n_close_ex_news": 0,
+   "beat_close_ex_news": 0,
+   "first": "2026-12-10",
+   "last": "2026-12-10",
    "status": "unproven"
   }
  },
@@ -1747,9 +1795,15 @@
    "files": 19,
    "source_commit": "87a5ca08caadcbf95190f4b7344408cbd3b9e585",
    "public_commit": "dd657d2984e77cc87b0db26b708291cd7bd3f0a6"
+  },
+  {
+   "date": "2026-12-09",
+   "files": 20,
+   "source_commit": "a32e1e9e5b0f8f4e0b437a4dce17fe0c1d30d362",
+   "public_commit": "9a4db1b903f733c5ded8d1c64ecfaf86af9414ba"
   }
  ],
- "unbroken_days": 50,
+ "unbroken_days": 51,
  "changelog": [
   [
    "2026-10-03",
