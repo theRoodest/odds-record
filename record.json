@@ -1,8 +1,8 @@
 {
- "built_at": "2026-12-17T06:16-05:00",
+ "built_at": "2026-12-18T06:30-05:00",
  "overall": {
   "key": "all",
-  "flagged": 505,
+  "flagged": 506,
   "settled": 466,
   "wins": 155,
   "losses": 311,
@@ -15,24 +15,24 @@
   ],
   "roi_staked": -0.11596501225401062,
   "n_close": 482,
-  "clv_mean": 0.004508108997785465,
+  "clv_mean": 0.004507511698410625,
   "clv_ci": [
-   0.001253982997428084,
-   0.007762234998142846
+   0.0012533719913804964,
+   0.0077616514054407535
   ],
   "beat_close": 286,
   "n_close_model": 100,
   "n_news": 22,
-  "clv_ex_news_mean": 0.002872668610382544,
+  "clv_ex_news_mean": 0.0028720427445158656,
   "n_close_ex_news": 460,
   "beat_close_ex_news": 267,
   "first": "2026-10-03",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "status": ""
  },
  "no_golf": {
   "key": "all but golf",
-  "flagged": 329,
+  "flagged": 330,
   "settled": 328,
   "wins": 150,
   "losses": 178,
@@ -45,19 +45,19 @@
   ],
   "roi_staked": -0.08985992201209257,
   "n_close": 306,
-  "clv_mean": 0.0005255338774477179,
+  "clv_mean": 0.0005245930333344081,
   "clv_ci": [
-   -0.004420348532282384,
-   0.0054714162871778195
+   -0.004421302236122812,
+   0.0054704883027916285
   ],
   "beat_close": 146,
   "n_close_model": 100,
   "n_news": 21,
-  "clv_ex_news_mean": -0.0022070208525998437,
+  "clv_ex_news_mean": -0.0022080310220688715,
   "n_close_ex_news": 285,
   "beat_close_ex_news": 128,
   "first": "2026-10-03",
-  "last": "2026-12-15",
+  "last": "2026-12-18",
   "status": ""
  },
  "by_sport": {
@@ -136,15 +136,15 @@
    ],
    "roi_staked": -0.5013365332735981,
    "n_close": 27,
-   "clv_mean": 0.00022636045663423405,
+   "clv_mean": 0.00021569755668338897,
    "clv_ci": [
-    -0.0068394636888481596,
-    0.0072921846021166276
+    -0.006851255440762458,
+    0.0072826505541292354
    ],
    "beat_close": 13,
    "n_close_model": 10,
    "n_news": 0,
-   "clv_ex_news_mean": 0.00022636045663423405,
+   "clv_ex_news_mean": 0.00021569755668338897,
    "n_close_ex_news": 27,
    "beat_close_ex_news": 13,
    "first": "2026-10-04",
@@ -453,7 +453,7 @@
   },
   "ncaab": {
    "key": "ncaab",
-   "flagged": 89,
+   "flagged": 90,
    "settled": 89,
    "wins": 38,
    "losses": 51,
@@ -478,7 +478,7 @@
    "n_close_ex_news": 68,
    "beat_close_ex_news": 39,
    "first": "2026-11-01",
-   "last": "2026-12-15",
+   "last": "2026-12-18",
    "status": ""
   },
   "spl": {
@@ -708,15 +708,15 @@
    ],
    "roi_staked": -0.49190875026256964,
    "n_close": 21,
-   "clv_mean": 0.0024297358489619105,
+   "clv_mean": 0.002416026406167967,
    "clv_ci": [
-    -0.005541662474261327,
-    0.010401134172185147
+    -0.005557771509765771,
+    0.010389824322101705
    ],
    "beat_close": 11,
    "n_close_model": 10,
    "n_news": 0,
-   "clv_ex_news_mean": 0.0024297358489619105,
+   "clv_ex_news_mean": 0.002416026406167967,
    "n_close_ex_news": 21,
    "beat_close_ex_news": 11,
    "first": "2026-10-04",
@@ -1232,7 +1232,7 @@
   },
   "ncaab/ml": {
    "key": "ncaab/ml",
-   "flagged": 56,
+   "flagged": 57,
    "settled": 56,
    "wins": 22,
    "losses": 34,
@@ -1257,7 +1257,7 @@
    "n_close_ex_news": 39,
    "beat_close_ex_news": 25,
    "first": "2026-11-02",
-   "last": "2026-12-15",
+   "last": "2026-12-18",
    "status": "proven; CLV < 0 at n=49"
   },
   "nba/ml": {
@@ -1879,9 +1879,15 @@
    "files": 16,
    "source_commit": "ad93c92c6bcf077e58ac6eff05e249d1bc7d6601",
    "public_commit": "92e92f9f0135ed2c68edc49aa89d66d54a3009df"
+  },
+  {
+   "date": "2026-12-17",
+   "files": 16,
+   "source_commit": "c3f806a38891ec005b801f9020746d44f2bee768",
+   "public_commit": "f71d9526c1a2d0c6666fa2aee0be5da38a281bda"
   }
  ],
- "unbroken_days": 1,
+ "unbroken_days": 2,
  "changelog": [
   [
    "2026-10-03",
@@ -4598,7 +4604,7 @@
    "stake": 0.004139692354931568,
    "outcome": 1.0,
    "profit": 0.925925925925926,
-   "clv": -0.013129489169186659,
+   "clv": -0.013194778748971236,
    "clv_basis": "model",
    "news": false
   },
@@ -5318,7 +5324,7 @@
    "stake": 0.001627166466202051,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.0010982023522064788,
+   "clv": -0.001132229901856574,
    "clv_basis": "model",
    "news": false
   },
@@ -5366,7 +5372,7 @@
    "stake": 0.0015611607059985901,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.019486284526654685,
+   "clv": 0.01943954327741948,
    "clv_basis": "model",
    "news": false
   },
@@ -5830,7 +5836,7 @@
    "stake": 0.0060651541728040295,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.024244037838872523,
+   "clv": 0.02420998837338073,
    "clv_basis": "model",
    "news": false
   },
@@ -6198,7 +6204,7 @@
    "stake": 0.006399544612618672,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.01847000357580153,
+   "clv": 0.018482848992035672,
    "clv_basis": "model",
    "news": false
   },
@@ -6406,7 +6412,7 @@
    "stake": 0.005424362336029495,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.0008569793126106395,
+   "clv": -0.0009298909798634014,
    "clv_basis": "model",
    "news": false
   },
@@ -6422,7 +6428,7 @@
    "stake": 0.004472669980385348,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.0011849506674498356,
+   "clv": 0.0011807090290476552,
    "clv_basis": "model",
    "news": false
   },
@@ -7414,7 +7420,7 @@
    "stake": 0.009140331622329287,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": -0.018025266613616142,
+   "clv": -0.018094405327963692,
    "clv_basis": "model",
    "news": false
   },
@@ -7814,7 +7820,7 @@
    "stake": 0.007583472167712827,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.0317500778402689,
+   "clv": 0.03176291886175059,
    "clv_basis": "model",
    "news": false
   },
@@ -9254,7 +9260,7 @@
    "stake": 0.012724007886486517,
    "outcome": -1.0,
    "profit": -1.0,
-   "clv": 0.021647272569752296,
+   "clv": 0.021660087697527808,
    "clv_basis": "model",
    "news": false
   },
