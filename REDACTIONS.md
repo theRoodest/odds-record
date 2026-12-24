@@ -45,3 +45,9 @@ explained rather than hidden. Two things qualify: a credential, and personal dat
 | 2026-10-20 | `reports/cfb-2026-10-20.md` | `c7ff04fe8ab05b39b29798c2334b14953313d3735a9924c13c7a345f19f36143` | `da2acc6759c9e4a6133ba01f95fde8e69a9bdff59700f173537204d5b90c6b99` | 3 stake(s) shown as "percent ($dollars)" reduced to the percentage on 2026-11-03: the dollar figure revealed the owner's bankroll size (personal data). No pick, price, line, EV or grade was touched. |
 | 2026-10-20 | `reports/pga-2026-10-20.md` | `a375653363d680f6228e47f4c5a2ab1eb8b83e0896532344ec36d5576ba88bcd` | `1e5dbc090e7f42195aecc46036db0adf82a34367292e15aef5efea472826212e` | 10 stake(s) shown as "percent ($dollars)" reduced to the percentage on 2026-11-03: the dollar figure revealed the owner's bankroll size (personal data). No pick, price, line, EV or grade was touched. |
 | 2026-10-18 | `reports/cfb-2026-10-18_0959.md` | `54eaf743fe0ab11188265a88f83100290b74605a07a97e8500779df0240a0bd5` | `4bea30cc45ef1f4744be032c6dde4c717ceba260134dc933b2be3ebcfc8c573b` | 3 stake(s) shown as "percent ($dollars)" reduced to the percentage on 2026-11-03: the dollar figure revealed the owner's bankroll size (personal data). No pick, price, line, EV or grade was touched. |
+
+## Files removed
+
+On 2026-12-24 the 20 `reports/plays-*.md` files (2026-11-11 to 2026-12-17) were removed, and that report is no longer
+hashed or published. They are the owner's personal promo plans with dollar stakes, not picks of this record. Their
+hashes stay in `hashes/`, so `shasum -c` reports those files as missing. No league report or grade was touched.
